@@ -11,35 +11,22 @@
   </head>
   <body>
     <header class="site-header">
-    <nav class="navbar navbar-expand-lg sticky-top bg-brand-cream border-bottom">
-      <div class="container py-2">
-        <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
-          <img src="public/img/logo-principal-transparente.png" alt="Logo de Pendulo" width="44" height="48" class="object-fit-contain">
-          <span class="font-serif fs-3">PENDULO</span>
-        </a>
-
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
-          <span class="navbar-toggler-icon"></span>
-        </button>
-
-        <div class="collapse navbar-collapse" id="menu">
-          <ul class="navbar-nav ms-auto small text-uppercase align-items-lg-center">
-            <li class="nav-item"><a class="nav-link" href="#categorias">Categorias</a></li>
-            <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
-            <li class="nav-item"><a class="nav-link" href="#cita">Lectura</a></li>
-            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
-            <li class="nav-item"><a class="nav-link" href="public/nosotros.html">Nosotros</a></li>
-            <li class="nav-item ms-lg-3">
-              <button class="btn btn-outline-dark btn-sm text-uppercase" type="button" data-bs-toggle="offcanvas" data-bs-target="#carrito" aria-controls="carrito">
-                <i class="bi bi-bag me-1"></i>
-                Carrito
-              </button>
-            </li>
-          </ul>
-        </div>
-      </div>
-    </nav>
-  </header>
+  <nav class="navbar navbar-expand-lg sticky-top bg-brand-cream border-bottom" aria-label="Navegación principal">
+    <div class="container py-2">
+      <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio"><img src="public/img/logo-principal-transparente.png" alt="Logo de Péndulo" width="44" height="48" class="object-fit-contain"><span class="font-serif fs-3">PÉNDULO</span></a>
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
+      <div class="collapse navbar-collapse" id="menu"><ul class="navbar-nav ms-auto small text-uppercase align-items-lg-center">
+        <li class="nav-item"><a class="nav-link active" aria-current="page" href="#inicio">Inicio</a></li>
+        <li class="nav-item"><a class="nav-link" href="#categorias">Categorías</a></li>
+        <li class="nav-item"><a class="nav-link" href="public/productos.html">Productos</a></li>
+        <li class="nav-item"><a class="nav-link" href="#cita">Lectura</a></li>
+        <li class="nav-item"><a class="nav-link" href="public/nosotros.html">Nosotros</a></li>
+        <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
+        <li class="nav-item ms-lg-3"><button class="btn btn-outline-dark btn-sm text-uppercase" type="button" data-bs-toggle="offcanvas" data-bs-target="#carrito" aria-controls="carrito"><i class="bi bi-bag me-1" aria-hidden="true"></i>Carrito</button></li>
+      </ul></div>
+    </div>
+  </nav>
+</header>
 
     <main id="inicio">
       <!-- La portada conserva la presentación, categorías y productos originales. -->
@@ -305,5 +292,6 @@
     <script src="public/js/site.js"></script>
   </body>
 </html>
+
 
 
