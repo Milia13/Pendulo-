@@ -1,85 +1,309 @@
 <!doctype html>
 <html lang="es">
-<head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Péndulo: cristales, velas y aromas para crear momentos de calma en tu día.">
-  <title>Péndulo | Rituales cotidianos</title>
-  <link rel="icon" href="public/img/logo-principal-transparente.png">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
-  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet">
-  <link href="public/css/styles.css" rel="stylesheet">
-</head>
-<body>
-  <!-- Navegación principal compartida por todas las páginas. -->
-  <header class="site-header">
-    <nav class="navbar navbar-expand-lg navbar-light" aria-label="Navegación principal">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>Péndulo | Tienda holística</title>
+    <meta name="description" content="Péndulo es una tienda holística de cristales, velas y sahumerios para crear rituales cotidianos y espacios de calma.">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css">
+    <link rel="stylesheet" href="public/css/styles.css">
+  </head>
+  <body>
+    <header class="site-header">
+    <nav class="navbar navbar-expand-lg sticky-top bg-brand-cream border-bottom">
       <div class="container py-2">
-        <a class="navbar-brand brand-lockup" href="index.html"><img src="public/img/logo-principal-transparente.png" alt="" width="48" height="48"><span>PÉNDULO</span></a>
-        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#mainMenu" aria-controls="mainMenu" aria-expanded="false" aria-label="Abrir menú"><span class="navbar-toggler-icon"></span></button>
-        <div class="collapse navbar-collapse" id="mainMenu">
-          <ul class="navbar-nav ms-auto align-items-lg-center gap-lg-2">
-            <li class="nav-item"><a class="nav-link active" aria-current="page" href="index.html">Inicio</a></li>
-            <li class="nav-item"><a class="nav-link" href="public/productos.html">Productos</a></li>
-            <li class="nav-item"><a class="nav-link" href="public/lecturas.html">Lecturas</a></li>
+        <a class="navbar-brand d-flex align-items-center gap-2" href="#inicio">
+          <img src="public/img/logo-principal-transparente.png" alt="Logo de Pendulo" width="44" height="48" class="object-fit-contain">
+          <span class="font-serif fs-3">PENDULO</span>
+        </a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menu" aria-controls="menu" aria-expanded="false" aria-label="Abrir menu">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse" id="menu">
+          <ul class="navbar-nav ms-auto small text-uppercase align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="#categorias">Categorias</a></li>
+            <li class="nav-item"><a class="nav-link" href="#productos">Productos</a></li>
+            <li class="nav-item"><a class="nav-link" href="#cita">Lectura</a></li>
+            <li class="nav-item"><a class="nav-link" href="#contacto">Contacto</a></li>
             <li class="nav-item"><a class="nav-link" href="public/nosotros.html">Nosotros</a></li>
-            <li class="nav-item ms-lg-2"><button class="btn btn-outline-earth btn-sm" type="button" data-bs-toggle="offcanvas" data-bs-target="#cartPanel" aria-controls="cartPanel"><i class="bi bi-bag me-1" aria-hidden="true"></i>Carrito <span class="cart-count" data-cart-count>0</span></button></li>
+            <li class="nav-item ms-lg-3">
+              <button class="btn btn-outline-dark btn-sm text-uppercase" type="button" data-bs-toggle="offcanvas" data-bs-target="#carrito" aria-controls="carrito">
+                <i class="bi bi-bag me-1"></i>
+                Carrito
+              </button>
+            </li>
           </ul>
         </div>
       </div>
     </nav>
   </header>
 
-  <main>
-    <!-- Presentación: una sola imagen protagonista para mantener la portada clara. -->
-    <section class="container hero-section py-5" aria-labelledby="heroTitle">
-      <div class="row align-items-center g-5">
-        <div class="col-lg-5">
-          <p class="eyebrow">Objetos con intención · Bienestar cotidiano</p>
-          <h1 id="heroTitle" class="display-title">Un pequeño ritual puede cambiar el ritmo del día.</h1>
-          <p class="hero-copy">Cristales, aromas y luz para volver a vos y hacer de tu espacio un lugar más sereno.</p>
-          <div class="d-flex flex-wrap gap-3"><a class="btn btn-earth" href="public/productos.html">Explorar productos <i class="bi bi-arrow-up-right ms-2" aria-hidden="true"></i></a><a class="btn btn-link-earth" href="public/lecturas.html">Conocer las lecturas</a></div>
-          <div class="hero-note"><span class="sun-mark" aria-hidden="true">✳</span><span>Elegí desde la calma.<br>Volvé a lo esencial.</span></div>
-        </div>
-        <div class="col-lg-7"><figure class="hero-figure"><img src="public/img/inicio-pendulo.png" alt="Selección de objetos de Péndulo para un ritual tranquilo" class="hero-image"><figcaption>Un espacio para pausar, respirar y conectar.</figcaption></figure></div>
-      </div>
-    </section>
-
-    <!-- El carrusel de Bootstrap presenta las tres familias principales. -->
-    <section class="section-soft py-5" aria-labelledby="categoryTitle">
-      <div class="container py-lg-3">
-        <div class="section-heading"><div><p class="eyebrow">Encontrá tu intención</p><h2 id="categoryTitle" class="section-title">Rituales en tres formas</h2></div><a href="public/productos.html" class="text-link">Ver el catálogo <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
-        <div id="categoryCarousel" class="carousel slide category-carousel" data-bs-ride="carousel" data-bs-interval="5500">
-          <div class="carousel-indicators"><button type="button" data-bs-target="#categoryCarousel" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Velas"></button><button type="button" data-bs-target="#categoryCarousel" data-bs-slide-to="1" aria-label="Sahumerios"></button><button type="button" data-bs-target="#categoryCarousel" data-bs-slide-to="2" aria-label="Cristales"></button></div>
-          <div class="carousel-inner">
-            <div class="carousel-item active"><div class="row g-0 align-items-center"><div class="col-md-7"><img class="carousel-image" src="public/img/Velas.png" alt="Velas cálidas para acompañar una pausa"></div><div class="col-md-5 carousel-copy"><span class="category-symbol" aria-hidden="true">☼</span><p class="eyebrow">01 · Luz</p><h3>Velas</h3><p>Una luz suave y un aroma familiar para marcar el comienzo de tu momento.</p><a class="text-link" href="public/productos.html#velas">Descubrir velas <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div></div></div>
-            <div class="carousel-item"><div class="row g-0 align-items-center"><div class="col-md-7"><img class="carousel-image" src="public/img/sahumerio.png" alt="Sahumerios para perfumar el hogar"></div><div class="col-md-5 carousel-copy"><span class="category-symbol" aria-hidden="true">✧</span><p class="eyebrow">02 · Aroma</p><h3>Sahumerios</h3><p>Fragancias que acompañan el cambio de aire y la renovación de tus espacios.</p><a class="text-link" href="public/productos.html#sahumerios">Descubrir sahumerios <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div></div></div>
-            <div class="carousel-item"><div class="row g-0 align-items-center"><div class="col-md-7"><img class="carousel-image" src="public/img/Cristal.png" alt="Cristales seleccionados para el hogar"></div><div class="col-md-5 carousel-copy"><span class="category-symbol" aria-hidden="true">◇</span><p class="eyebrow">03 · Tierra</p><h3>Cristales</h3><p>Piezas naturales para sumar textura, belleza e intención a tu rincón favorito.</p><a class="text-link" href="public/productos.html#cristales">Descubrir cristales <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div></div></div>
+    <main id="inicio">
+      <!-- La portada conserva la presentación, categorías y productos originales. -->
+      <section class="container py-5">
+        <div class="row align-items-center g-4 g-lg-5">
+          <div class="col-lg-5">
+            <img src="public/img/logo-principal-transparente.png" alt="Logo principal Pendulo" class="img-fluid mb-4 hero-logo">
+            <p class="text-uppercase small letter-spaced mb-3">tienda holistica</p>
+            <h1 class="font-serif display-4 lh-1 mb-4">Cristales, aromas y luz para tus rituales cotidianos.</h1>
+            <p class="lead fw-light mb-4">Pendulo acompana a personas que buscan bienestar, calma y objetos con sentido para armonizar sus espacios.</p>
+            <div class="d-flex flex-wrap gap-3">
+              <a href="#productos" class="btn btn-brand px-4 py-3 text-uppercase small">Ver productos</a>
+              <a href="#cita" class="btn btn-outline-dark px-4 py-3 text-uppercase small">Reservar lectura</a>
+            </div>
           </div>
-          <button class="carousel-control-prev" type="button" data-bs-target="#categoryCarousel" data-bs-slide="prev" aria-label="Categoría anterior"><span class="carousel-control-prev-icon"></span></button><button class="carousel-control-next" type="button" data-bs-target="#categoryCarousel" data-bs-slide="next" aria-label="Categoría siguiente"><span class="carousel-control-next-icon"></span></button>
+
+          <div class="col-lg-7">
+            <img src="public/img/inicio-pendulo.png" class="img-fluid w-100 rounded-1 soft-shadow hero-img" alt="Productos principales de Pendulo">
+          </div>
+        </div>
+      </section>
+
+      <!-- Carrusel de categorías de Bootstrap. -->
+      <section id="categorias" class="py-5 bg-white">
+        <div class="container">
+          <div class="row mb-4 justify-content-center text-center">
+            <div class="col-lg-8">
+              <h2 class="font-serif display-5 mb-0">Categorias</h2>
+            </div>
+          </div>
+
+          <div id="carouselCategorias" class="carousel carousel-dark slide category-carousel soft-shadow" data-bs-ride="carousel">
+            <div class="carousel-indicators">
+              <button type="button" data-bs-target="#carouselCategorias" data-bs-slide-to="0" class="active" aria-current="true" aria-label="Velas"></button>
+              <button type="button" data-bs-target="#carouselCategorias" data-bs-slide-to="1" aria-label="Sahumerios"></button>
+              <button type="button" data-bs-target="#carouselCategorias" data-bs-slide-to="2" aria-label="Cristales"></button>
+            </div>
+
+            <div class="carousel-inner">
+              <div class="carousel-item active">
+                <div class="row g-0 align-items-center">
+                  <div class="col-lg-7">
+                    <img src="public/img/Velas.png" class="d-block w-100 category-slide-img" alt="Velas aromaticas">
+                  </div>
+                  <div class="col-lg-5">
+                    <div class="category-slide-text">
+                      <i class="bi bi-brightness-high brand-gold fs-3"></i>
+                      <h3 class="font-serif display-5 mt-3">Velas</h3>
+                      <p class="fw-light">Luz, aroma y calidez para crear un momento de pausa dentro de la rutina.</p>
+                      <a class="btn btn-brand px-4 text-uppercase small" href="#productos">Ver velas</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="row g-0 align-items-center">
+                  <div class="col-lg-7">
+                    <img src="public/img/sahumerio.png" class="d-block w-100 category-slide-img" alt="Sahumerios">
+                  </div>
+                  <div class="col-lg-5">
+                    <div class="category-slide-text">
+                      <i class="bi bi-stars brand-gold fs-3"></i>
+                      <h3 class="font-serif display-5 mt-3">Sahumerios</h3>
+                      <p class="fw-light">Fragancias para limpiar, renovar y armonizar el hogar antes de empezar o cerrar el dia.</p>
+                      <a class="btn btn-brand px-4 text-uppercase small" href="#productos">Ver sahumerios</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+
+              <div class="carousel-item">
+                <div class="row g-0 align-items-center">
+                  <div class="col-lg-7">
+                    <img src="public/img/Cristal.png" class="d-block w-100 category-slide-img" alt="Cristales de cuarzo">
+                  </div>
+                  <div class="col-lg-5">
+                    <div class="category-slide-text">
+                      <i class="bi bi-gem brand-gold fs-3"></i>
+                      <h3 class="font-serif display-5 mt-3">Cristales</h3>
+                      <p class="fw-light">Piezas naturales para acompanarte en meditacion, decoracion o proteccion energetica.</p>
+                      <a class="btn btn-brand px-4 text-uppercase small" href="#productos">Ver cristales</a>
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <button class="carousel-control-prev" type="button" data-bs-target="#carouselCategorias" data-bs-slide="prev">
+              <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Anterior</span>
+            </button>
+            <button class="carousel-control-next" type="button" data-bs-target="#carouselCategorias" data-bs-slide="next">
+              <span class="carousel-control-next-icon" aria-hidden="true"></span>
+              <span class="visually-hidden">Siguiente</span>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Productos originales y carrito de demostración. -->
+      <section id="productos" class="py-5">
+        <div class="container">
+          <div class="row mb-4 justify-content-center text-center">
+            <div class="col-lg-8">
+              <h2 class="font-serif display-5 mb-0">Productos destacados</h2>
+            </div>
+          </div>
+
+          <div class="row g-4">
+            <div class="col-md-6 col-lg-4">
+              <article class="card h-100 border-0 rounded-1 soft-shadow">
+                <img src="public/img/Cristal.png" class="card-img-top product-img" alt="Cristales energeticos">
+                <div class="card-body d-flex flex-column">
+                  <p class="text-uppercase small letter-spaced brand-gold mb-2">energia</p>
+                  <h3 class="font-serif h4">Cristales</h3>
+                  <p class="small">Para decorar, meditar y sumar intencion a tus espacios.</p>
+                  <p class="fw-semibold mt-auto">$8.500</p>
+                  <button class="btn btn-brand w-100 add-to-cart" type="button" data-bs-toggle="offcanvas" data-bs-target="#carrito" aria-controls="carrito" data-name="Cristales" data-price="8500" data-image="public/img/Cristal.png">Agregar al carrito</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <article class="card h-100 border-0 rounded-1 soft-shadow">
+                <img src="public/img/Velas.png" class="card-img-top product-img" alt="Velas aromaticas">
+                <div class="card-body d-flex flex-column">
+                  <p class="text-uppercase small letter-spaced brand-gold mb-2">luz</p>
+                  <h3 class="font-serif h4">Velas aromaticas</h3>
+                  <p class="small">Aromas calidos para bajar el ritmo y crear atmosfera.</p>
+                  <p class="fw-semibold mt-auto">$12.000</p>
+                  <button class="btn btn-brand w-100 add-to-cart" type="button" data-bs-toggle="offcanvas" data-bs-target="#carrito" aria-controls="carrito" data-name="Velas aromaticas" data-price="12000" data-image="public/img/Velas.png">Agregar al carrito</button>
+                </div>
+              </article>
+            </div>
+
+            <div class="col-md-6 col-lg-4">
+              <article class="card h-100 border-0 rounded-1 soft-shadow">
+                <img src="public/img/sahumerio.png" class="card-img-top product-img" alt="Sahumerios naturales">
+                <div class="card-body d-flex flex-column">
+                  <p class="text-uppercase small letter-spaced brand-gold mb-2">aroma</p>
+                  <h3 class="font-serif h4">Sahumerios</h3>
+                  <p class="small">Fragancias para limpiar, armonizar y renovar el ambiente.</p>
+                  <p class="fw-semibold mt-auto">$5.200</p>
+                  <button class="btn btn-brand w-100 add-to-cart" type="button" data-bs-toggle="offcanvas" data-bs-target="#carrito" aria-controls="carrito" data-name="Sahumerios" data-price="5200" data-image="public/img/sahumerio.png">Agregar al carrito</button>
+                </div>
+              </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Formulario visual de reserva de lectura. -->
+      <section id="cita" class="py-5 reading-section">
+        <div class="container">
+          <div class="row g-5 align-items-stretch">
+            <div class="col-lg-5">
+              <p class="text-uppercase small letter-spaced brand-gold">tirada de cartas</p>
+              <h2 class="font-serif display-5 mb-3">Reserva tu lectura</h2>
+              <p class="fw-light mb-4">Elegi el tipo de consulta y dejanos tus datos. Te contactamos para confirmar el horario y preparar una lectura alineada con tu intencion.</p>
+              <img src="public/img/cartas tarot.webp" class="img-fluid w-100 reading-img" alt="Cartas de tarot para lectura">
+            </div>
+
+            <div class="col-lg-7">
+              <form class="reading-form" action="#" method="get">
+                <div class="row g-4">
+                  <div class="col-md-6">
+                    <label class="form-label" for="nombre">Nombre completo</label>
+                    <input class="form-control" type="text" id="nombre" name="nombre">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="telefono">Telefono/WhatsApp</label>
+                    <input class="form-control" type="tel" id="telefono" name="telefono">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="email">Email</label>
+                    <input class="form-control" type="email" id="email" name="email">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="tipo-lectura">Tipo de lectura</label>
+                    <select class="form-select" id="tipo-lectura" name="tipo-lectura">
+                      <option>Elegi una opcion</option>
+                      <option>Lectura general</option>
+                      <option>Amor y vinculos</option>
+                      <option>Trabajo y proyectos</option>
+                      <option>Energia del mes</option>
+                    </select>
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="fecha">Fecha preferida</label>
+                    <input class="form-control" type="date" id="fecha" name="fecha">
+                  </div>
+                  <div class="col-md-6">
+                    <label class="form-label" for="horario">Horario preferido</label>
+                    <input class="form-control" type="time" id="horario" name="horario">
+                  </div>
+                  <div class="col-12">
+                    <label class="form-label" for="intencion">Intencion o tema de consulta</label>
+                    <textarea class="form-control" id="intencion" name="intencion" rows="4" placeholder="Contanos brevemente que queres trabajar en la lectura."></textarea>
+                  </div>
+                  <div class="col-12">
+                    <label class="reading-check">
+                      <input type="checkbox" name="acepto">
+                      <span>Acepto ser contactada/o para coordinar la cita.</span>
+                    </label>
+                  </div>
+                  <div class="col-12">
+                    <button class="btn btn-brand px-4 py-3 text-uppercase small" type="submit">Enviar solicitud</button>
+                  </div>
+                </div>
+              </form>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <aside class="offcanvas offcanvas-end cart-panel" tabindex="-1" id="carrito" aria-labelledby="carritoTitulo">
+      <div class="offcanvas-header cart-panel-header">
+        <div>
+          <p class="text-uppercase small letter-spaced brand-gold mb-1">compra</p>
+          <h2 class="offcanvas-title font-serif display-6 mb-0" id="carritoTitulo">Carrito</h2>
+        </div>
+        <button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar"></button>
+      </div>
+
+      <div class="offcanvas-body cart-panel-body">
+        <div class="cart-empty">
+          <i class="bi bi-bag"></i>
+          <p>Tu carrito esta vacio.</p>
+        </div>
+
+        <div id="cartItems" class="cart-items"></div>
+
+        <div class="cart-total">
+          <div class="d-flex justify-content-between align-items-center h5 mb-3">
+            <span>Total</span>
+            <span id="cartTotal">$0</span>
+          </div>
+          <button id="clearCart" class="btn btn-outline-dark w-100 mb-2" type="button">Vaciar carrito</button>
+          <button id="checkoutCart" class="btn btn-brand w-100" type="button">Finalizar compra</button>
         </div>
       </div>
-    </section>
+    </aside>
 
-    <!-- Tarjetas semánticas con acceso directo al catálogo y al carrito. -->
-    <section class="container py-5 featured-section" aria-labelledby="featuredTitle">
-      <div class="section-heading"><div><p class="eyebrow">Una selección para empezar</p><h2 id="featuredTitle" class="section-title">Favoritos de Péndulo</h2></div><a href="public/productos.html" class="text-link">Ver todos <i class="bi bi-arrow-right" aria-hidden="true"></i></a></div>
-      <div class="row g-4">
-        <div class="col-sm-6 col-lg-4"><article class="product-card h-100"><a class="product-photo" href="public/productos.html#cristales"><img src="public/img/Cristal.png" alt="Cristales naturales" loading="lazy"><span class="product-tag">Tierra</span></a><div class="product-info"><p class="eyebrow">Pieza natural</p><h3>Cristales seleccionados</h3><p>Texturas y tonos únicos para acompañar tus espacios.</p><div class="product-buy"><strong>$8.500</strong><button class="btn btn-earth btn-sm add-to-cart" type="button" data-name="Cristales seleccionados" data-price="8500" data-image="public/img/Cristal.png" aria-label="Agregar cristales al carrito"><i class="bi bi-plus-lg" aria-hidden="true"></i></button></div></div></article></div>
-        <div class="col-sm-6 col-lg-4"><article class="product-card h-100"><a class="product-photo" href="public/productos.html#velas"><img src="public/img/Velas.png" alt="Vela artesanal aromática" loading="lazy"><span class="product-tag">Luz</span></a><div class="product-info"><p class="eyebrow">Pausa cálida</p><h3>Vela aromática</h3><p>Una compañía suave para cerrar el día sin apuro.</p><div class="product-buy"><strong>$12.000</strong><button class="btn btn-earth btn-sm add-to-cart" type="button" data-name="Vela aromática" data-price="12000" data-image="public/img/Velas.png" aria-label="Agregar vela al carrito"><i class="bi bi-plus-lg" aria-hidden="true"></i></button></div></div></article></div>
-        <div class="col-sm-6 col-lg-4"><article class="product-card h-100"><a class="product-photo" href="public/productos.html#sahumerios"><img src="public/img/sahumerio.png" alt="Sahumerios naturales" loading="lazy"><span class="product-tag">Aroma</span></a><div class="product-info"><p class="eyebrow">Aire nuevo</p><h3>Sahumerios</h3><p>Notas aromáticas para transformar la atmósfera.</p><div class="product-buy"><strong>$5.200</strong><button class="btn btn-earth btn-sm add-to-cart" type="button" data-name="Sahumerios" data-price="5200" data-image="public/img/sahumerio.png" aria-label="Agregar sahumerios al carrito"><i class="bi bi-plus-lg" aria-hidden="true"></i></button></div></div></article></div>
+    <footer id="contacto" class="bg-brand-earth text-white py-5">
+      <div class="container">
+        <div class="row g-4 align-items-center">
+          <div class="col-md-6">
+            <img src="public/img/logo-principal-transparente.png" alt="Logo Pendulo sin fondo" width="120" class="mb-3 footer-logo">
+            <h2 class="font-serif display-6 mb-1">PENDULO</h2>
+            <p class="text-uppercase small letter-spaced mb-0">cristales - velas - sahumerios</p>
+          </div>
+          <div class="col-md-6 text-md-end">
+            <p class="mb-2">Pedidos, consultas y productos holisticos personalizados.</p>
+            <a class="link-light text-decoration-none me-3" href="https://www.instagram.com/" target="_blank" rel="noreferrer"><i class="bi bi-instagram"></i> Instagram</a>
+            <a class="link-light text-decoration-none" href="https://wa.me/" target="_blank" rel="noreferrer"><i class="bi bi-whatsapp"></i> WhatsApp</a>
+          </div>
+        </div>
       </div>
-    </section>
+    </footer>
 
-    <section class="container py-5"><div class="ritual-banner"><div><p class="eyebrow">Un momento para vos</p><h2>Hacé lugar a la pausa.</h2><p>Las lecturas de cartas son un espacio de reflexión para mirar tus preguntas con otra perspectiva.</p><a class="btn btn-earth" href="public/lecturas.html">Conocer las lecturas</a></div><img src="public/img/cartas%20tarot.webp" alt="Mazo de cartas dispuesto para una lectura" loading="lazy"></div></section>
-  </main>
-
-  <!-- El aside del carrito usa el componente offcanvas de Bootstrap. -->
-  <aside class="offcanvas offcanvas-end cart-panel" tabindex="-1" id="cartPanel" aria-labelledby="cartTitle"><div class="offcanvas-header"><div><p class="eyebrow mb-1">Tu selección</p><h2 class="offcanvas-title section-title" id="cartTitle">Carrito</h2></div><button type="button" class="btn-close" data-bs-dismiss="offcanvas" aria-label="Cerrar carrito"></button></div><div class="offcanvas-body d-flex flex-column"><div class="cart-empty"><i class="bi bi-bag-heart" aria-hidden="true"></i><p>Tu carrito está esperando un ritual.</p></div><div id="cartItems" class="cart-items"></div><div class="cart-summary mt-auto"><div class="d-flex justify-content-between mb-3"><span>Total</span><strong id="cartTotal">$0</strong></div><button id="clearCart" class="btn btn-outline-earth w-100 mb-2" type="button">Vaciar carrito</button><button id="checkoutCart" class="btn btn-earth w-100" type="button">Finalizar compra simulada</button></div></div></aside>
-
-  <!-- Pie global: navegación secundaria y canales de contacto. -->
-  <footer class="site-footer"><div class="container py-5"><div class="row g-4 align-items-end"><div class="col-md-5"><a class="brand-lockup footer-brand" href="index.html"><img src="public/img/logo-principal-transparente.png" alt="" width="52" height="52"><span>PÉNDULO</span></a><p class="footer-note">Cristales · Velas · Sahumerios</p></div><div class="col-md-4"><p class="footer-note">Objetos para crear calma, conexión y bienestar en lo cotidiano.</p><a class="footer-link" href="public/nosotros.html">Nuestra historia <i class="bi bi-arrow-up-right" aria-hidden="true"></i></a></div><div class="col-md-3 text-md-end"><p class="eyebrow">Seguinos</p><a class="social-link" href="https://www.instagram.com/" target="_blank" rel="noreferrer" aria-label="Instagram de Péndulo"><i class="bi bi-instagram" aria-hidden="true"></i></a><a class="social-link" href="https://wa.me/" target="_blank" rel="noreferrer" aria-label="WhatsApp de Péndulo"><i class="bi bi-whatsapp" aria-hidden="true"></i></a></div></div><div class="footer-bottom"><span>© 2026 Péndulo</span><span>Hecho con intención</span></div></div></footer>
-
-  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script><script src="public/js/site.js"></script>
-</body>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="public/js/site.js"></script>
+  </body>
 </html>
+
+

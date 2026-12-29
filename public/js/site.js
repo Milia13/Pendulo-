@@ -53,8 +53,8 @@ document.querySelectorAll(".add-to-cart").forEach((button) => {
     if (existing) existing.quantity += 1;
     else cart.push({ name, price: Number(button.dataset.price), image: button.dataset.image, quantity: 1 });
     renderCart();
-    const panel = document.getElementById("cartPanel");
-    if (panel && window.bootstrap) bootstrap.Offcanvas.getOrCreateInstance(panel).show();
+    const panel = document.getElementById("cartPanel") || document.getElementById("carrito");
+    if (panel && window.bootstrap && !panel.classList.contains("show")) bootstrap.Offcanvas.getOrCreateInstance(panel).show();
   });
 });
 
